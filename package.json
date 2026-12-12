@@ -11,7 +11,7 @@
     "url": "git+https://github.com/ItzShengou/Base-Telegram-Bot.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "Kyoto",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
