@@ -1,0 +1,30 @@
+{
+    "en": {
+        "start": "Hi, {name}!",
+        "menuOpened": "Menu opened",
+        "help": "Send /start",
+        "helpTrigger": "Help",
+        "noAccess": "Not enough rights",
+        "adminPanel": "Admin panel",
+        "addAdminUsage": "Usage: /addadmin <id>",
+        "adminAdded": "User {id} is now an admin",
+        "adminExists": "User {id} is already an admin",
+        "removeAdminUsage": "Usage: /removeadmin <id>",
+        "adminRemoved": "User {id} is no longer an admin",
+        "adminMissing": "User {id} is not an admin"
+    },
+    "ru": {
+        "start": "Привет, {name}!",
+        "menuOpened": "Меню открыто",
+        "help": "Напишите /start",
+        "helpTrigger": "Помощь",
+        "noAccess": "Недостаточно прав",
+        "adminPanel": "Админ-панель",
+        "addAdminUsage": "Использование: /addadmin <id>",
+        "adminAdded": "Пользователь {id} теперь админ",
+        "adminExists": "Пользователь {id} уже админ",
+        "removeAdminUsage": "Использование: /removeadmin <id>",
+        "adminRemoved": "Пользователь {id} больше не админ",
+        "adminMissing": "Пользователь {id} не админ"
+    }
+}

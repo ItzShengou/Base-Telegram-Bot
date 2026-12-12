@@ -1,0 +1,25 @@
+{
+    "Telegram": {
+        "Token": "TOKEN_HERE"
+    },
+    "Settings": {
+        "provider": "sql",
+        "language": "en"
+    },
+    "Database": {
+        "mysql": {
+            "host": "localhost",
+            "port": 3306,
+            "user": "root",
+            "password": "",
+            "database": "telegram_bot"
+        },
+        "sql": {
+            "file": "data/bot.sqlite"
+        },
+        "mongodb": {
+            "url": "mongodb://127.0.0.1:27017",
+            "database": "telegram_bot"
+        }
+    }
+}
